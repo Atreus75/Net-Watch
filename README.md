@@ -21,7 +21,6 @@ Net-Watch subscribes to Windows ETW network events and keeps track of network ac
 ---
 
 ## Current Platform
-
 **Supported:**
 
 * Windows
